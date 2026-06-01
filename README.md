@@ -167,20 +167,31 @@ class PreethiB:
 |:---|:---|:---|
 | **💧 Personalized Chlorine Testing Kit** | ESP32 · TCS3200 · SEN0189 · ThingsBoard · MQTT · MicroPython | Detects residual chlorine (0.1–5.0 mg/L) & turbidity in real-time; cloud dashboard with Telegram alert bot; Published as IoT-based Water Quality Monitoring Research Paper |
 | **🏭 Clean Room Parameter Monitor** | ESP32 · Sensors · ThingsBoard · MQTT · Wi-Fi | Continuous real-time monitoring of clean room environmental parameters; centralized cloud dashboard with automated alert mechanisms and data storage for industrial compliance |
+| **🧠 NeuroPatch – Smart Skin Patch for Brain Monitoring & Response** | ADS1299 · ESP32 · EEG Signal Processing · AI · IoT · Wi-Fi | Developed a wearable neuro-monitoring platform capable of real-time brain signal acquisition, seizure detection, neurological activity analysis, and cloud-enabled remote patient monitoring for healthcare applications. |
+
 
 </div>
 
 ---
 
-## 🏅 Achievements & Recognitions
+
+
+
+## 🏅 Achievements &  Recognitions
+
 
 <div align="center">
 
 | 🏆 | Achievement | Details |
 |:---:|:---|:---|
+| 🏅 | Patent Application Filed | Personalized Testing Kit for Residual Chlorine in Drinking Water |
+| 📄 | Research Publication | IoT-Based Water Quality Monitoring System |
+| 🧠 | Healthcare Innovation Project | NeuroPatch – Smart Skin Patch for Brain Monitoring & Response |
+
+| 🏆 | EVENTS | Details |
+|:---:|:---|:---|
 | 🥈 | **2nd Qualified — IDEATHON 7.0** | Sri Ramakrishna Engineering College |
 | 🔥 | **Finalist — 36-Hour National Hackathon** | Sri Ramakrishna Engineering College |
-| 📄 | **Published Research Paper** | IoT-Based Water Quality Monitoring System |
 | 🤖 | **Participant — ASIMOV Technical Event** | Sri Ramakrishna Engineering College |
 | 🦾 | **Participant — ROBOFIESTA Technical Event** | Sri Ramakrishna Engineering College |
 | 💡 | **Participant — ACUMEN'24 Technical Event** | Kongu Engineering College |
